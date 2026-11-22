@@ -1,0 +1,12 @@
+# Dati: si scaricano con scripts/download_data.py (troppo grandi per GitHub)
+data/raw/
+data/*.duckdb
+data/*.duckdb.wal
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
