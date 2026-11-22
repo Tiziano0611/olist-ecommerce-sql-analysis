@@ -79,7 +79,7 @@ dipende quasi solo dall'acquisizione di nuovi clienti. Chi fa due ordini vale in
 ## Come riprodurre l'analisi
 
 ```bash
-git clone https://github.com/<tuo-username>/olist-ecommerce-sql-analysis.git
+git clone https://github.com/Tiziano0611/olist-ecommerce-sql-analysis.git
 cd olist-ecommerce-sql-analysis
 pip install -r requirements.txt
 
